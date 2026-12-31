@@ -1,0 +1,14 @@
+plugins/fantasydream.type-navigation.toml
+  h_1cd0f22fd6a213 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dc4bf274f5968425747ad047172d84ca5ae018d2",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
