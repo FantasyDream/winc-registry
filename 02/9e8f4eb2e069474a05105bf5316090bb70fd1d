@@ -1,0 +1,14 @@
+plugins/fantasydream.spring-endpoints.toml
+  h_1cd0f22fd6a213 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "029e8f4eb2e069474a05105bf5316090bb70fd1d",
+  "prompts": {},
+  "humans": {
+    "h_1cd0f22fd6a213": {
+      "author": "diwen.zhang <diwen.zhang@lkcoffee.com>"
+    }
+  }
+}
